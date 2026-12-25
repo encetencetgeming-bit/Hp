@@ -18,7 +18,7 @@ jobs:
           path: _saya
 
       - name: Terapkan tampilan HP Kedua
-        run: python3 _saya/ubah.py
+        run: unzip -o _saya/ubah.zip -d _saya && python3 _saya/ubah.py
 
       - name: Matikan pengiriman log ke pihak ketiga
         run: |
